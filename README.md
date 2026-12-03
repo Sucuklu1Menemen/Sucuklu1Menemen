@@ -28,8 +28,6 @@ Elektronik Teknolojisi ve Bilgisayar Programcılığı odaklı çalışmalarım�
 **Programlama**  
 ![C](https://img.shields.io/badge/C-0A66C2?style=flat&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
 
@@ -44,19 +42,8 @@ Elektronik Teknolojisi ve Bilgisayar Programcılığı odaklı çalışmalarım�
 ![Multisim](https://img.shields.io/badge/Multisim-00AEEF?style=flat)
 ![Proteus](https://img.shields.io/badge/Proteus-1C355E?style=flat)
 
-## Öne Çıkan Çalışmalar
-
-| Çalışma | Odak | Durum |
-|---|---|---|
-| **[Proje Adı](https://github.com/Sucuklu1Menemen/REPO_ADI)** | Dijital mantık / devre tasarımı / güç elektroniği | Geliştiriliyor |
-| **[Proje Adı](https://github.com/Sucuklu1Menemen/REPO_ADI)** | Android uygulama / görüntü işleme | Geliştiriliyor |
-| **[Proje Adı](https://github.com/Sucuklu1Menemen/REPO_ADI)** | Termux / Bash otomasyonu | Geliştiriliyor |
-| **[Proje Adı](https://github.com/Sucuklu1Menemen/REPO_ADI)** | GitHub Actions / otomatik derleme ve yayınlama | Geliştiriliyor |
-
-> Proje kartları, tamamlanan çalışmalar ve demo bağlantılarıyla bu bölümün altında genişletilecektir.
-
 ## İletişim
 
-Profesyonel profil ve iş birliği için LinkedIn bağlantısı: [LinkedIn](https://www.linkedin.com/in/)
+Profesyonel profil ve iş birliği için LinkedIn bağlantısı: [LinkedIn](https://www.linkedin.com/in/beren-cahit-erol-019458404?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 <sub>Donanım ve yazılımın gerçek dünya problemlerine uygulanmasına odaklanıyorum.</sub>
